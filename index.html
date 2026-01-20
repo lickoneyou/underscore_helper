@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Text Converter</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Text Converter</h1>
+    <p>Enter text below. It will be converted to lowercase with spaces replaced by underscores.</p>
+    
+    <div class="input-section">
+      <label for="input">Input Text:</label>
+      <textarea id="input" class="input" placeholder="Type or paste your text here..."></textarea>
+    </div>
+    
+    <div class="output-section">
+      <label for="output">Converted Text:</label>
+      <div class="output_wrapper">
+        <textarea id="output" class="output" readonly placeholder="Converted text will appear here..."></textarea>
+        <button class="copy_button">Copy</button>
+      </div>
+      <p class="copy-status">Click "Copy" to copy the converted text to clipboard</p>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
